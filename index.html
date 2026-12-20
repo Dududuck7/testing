@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- code from default 1.1 swipper website, tap get started and find Default -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!-- A CSS link of aos animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    
+   
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Galaxy X</a>
+
+            <ul class="navbar">
+                <li> <a href="index.html" class="nav_link active">Home</a></li>
+                <li> <a href="shop.html" class="nav_link">Shop</a></li>
+                <li> <a href="contact.html" class="nav_link">contact</a></li>
+            </ul>
+
+            <input type="Search" placeholder="Search">
+            <!-- <i class="fa-solid fa-cart-shopping cart-icon"></i> -->
+        </nav>
+    </header>
+
+   <section id="slider_section">
+        <!-- swipper code from swipper website,default's core no 62 to 74 -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            
+            <div class="swiper-slide">
+              <img src="images/indeximg2.jpg" alt="" />
+            </div>
+            
+            <div class="swiper-slide">
+              <img src="images/s26-ultra-rear.avif" alt="" />
+            </div>
+    
+          </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p><p>&copy; My website. All right reserve.</p></p>
+    </footer>
+
+    <!-- code from deafult 1.2 swipper website, tap get started and find Default -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- JS link of aos animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- engine key to work a slider, from Default's core no 80 to 82-->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        loop: true, //to loop the image
+        autoplay: { delay: 3000 }, //the speed of next images delay by seconds
+        speed: 2000, //to control the speed of image swapping
+        effect: "fade", //coverflow, fade, slide (the style of swapping)
+
+        //adding button to swip
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+
+    <!-- engine key of aos animation -->
+    <script>
+      AOS.init();
+    </script>
+</body>
+</html>
